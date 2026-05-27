@@ -1,0 +1,16 @@
+"Status","Start Time","Stop Time","Duration in ms","Parent Suite","Suite","Sub Suite","Test Class","Test Method","Name","Description"
+"passed","Fri May 22 18:50:33 BRT 2026","Fri May 22 18:50:38 BRT 2026","4158","","Login","","CT004 - Submissão de campos vazios","","CT004 - Submissão de campos vazios","  Como usuário do sistema
+  Quero autenticar minha conta
+  Para acessar a área logada com segurança"
+"passed","Fri May 22 18:50:22 BRT 2026","Fri May 22 18:50:28 BRT 2026","5807","","Login","","CT002 - Tentativa com senha incorreta","","CT002 - Tentativa com senha incorreta","  Como usuário do sistema
+  Quero autenticar minha conta
+  Para acessar a área logada com segurança"
+"passed","Fri May 22 18:50:28 BRT 2026","Fri May 22 18:50:33 BRT 2026","5300","","Login","","CT003 - Tentativa com usuário não cadastrado","","CT003 - Tentativa com usuário não cadastrado","  Como usuário do sistema
+  Quero autenticar minha conta
+  Para acessar a área logada com segurança"
+"passed","Fri May 22 18:50:10 BRT 2026","Fri May 22 18:50:17 BRT 2026","7398","","Home","","CT005 - Validar exibição e preços dos produtos no catálogo","","CT005 - Validar exibição e preços dos produtos no catálogo","  Como usuário do e-commerce
+  Quero validar comportamentos da página inicial
+  Para garantir a navegação e visualização correta de informações"
+"passed","Fri May 22 18:50:17 BRT 2026","Fri May 22 18:50:22 BRT 2026","4749","","Login","","CT001 - Login com sucesso","","CT001 - Login com sucesso","  Como usuário do sistema
+  Quero autenticar minha conta
+  Para acessar a área logada com segurança"

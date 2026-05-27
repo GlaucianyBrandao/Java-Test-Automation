@@ -1,0 +1,6 @@
+"Epic","Feature","Story","FAILED","BROKEN","PASSED","SKIPPED","UNKNOWN"
+"","Login","CT004 - Submissão de campos vazios","0","0","1","0","0"
+"","Login","CT002 - Tentativa com senha incorreta","0","0","1","0","0"
+"","Login","CT003 - Tentativa com usuário não cadastrado","0","0","1","0","0"
+"","Home","CT005 - Validar exibição e preços dos produtos no catálogo","0","0","1","0","0"
+"","Login","CT001 - Login com sucesso","0","0","1","0","0"
